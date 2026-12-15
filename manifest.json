@@ -1,0 +1,22 @@
+{
+  "apiVersion": 1,
+  "id": "backtick.nord",
+  "name": "Nord",
+  "version": "1.0.0",
+  "author": "DDDASHXD",
+  "description": "Choose Use theme for a dark blue workspace and editor palette.",
+  "license": "UNLICENSED",
+  "repository": "https://github.com/DDDASHXD/backtick-plugin-nord",
+  "theme": {
+    "background": "#2e3440",
+    "foreground": "#eceff4",
+    "sidebar": "#242933",
+    "border": "#4c566a",
+    "card": "#3b4252",
+    "primary": "#88c0d0",
+    "muted": "#434c5e",
+    "popover": "#3b4252",
+    "editor": "#272d38",
+    "text": "#e5e9f0"
+  }
+}
