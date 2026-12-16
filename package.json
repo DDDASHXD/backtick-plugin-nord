@@ -6,6 +6,6 @@
     "build": "backtick-plugin"
   },
   "devDependencies": {
-    "@backticknotes/plugin-sdk": "0.2.0"
+    "@backticknotes/plugin-sdk": "1.0.0"
   }
 }

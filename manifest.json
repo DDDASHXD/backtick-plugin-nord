@@ -1,8 +1,8 @@
 {
-  "apiVersion": 2,
+  "apiVersion": 3,
   "id": "backtick.nord",
   "name": "Nord",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "author": "DDDASHXD",
   "description": "Choose Use theme for a dark blue workspace and editor palette.",
   "license": "UNLICENSED",
@@ -18,5 +18,8 @@
     "popover": "#3b4252",
     "editor": "#272d38",
     "text": "#e5e9f0"
-  }
+  },
+  "scopes": [
+    "personal"
+  ]
 }
